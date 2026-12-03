@@ -1,0 +1,39 @@
+# Unity: pastas geradas automaticamente
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Arquivos do Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vsconfig
+
+# Restos do WebGL Publisher
+connectwebgl.zip
+webgl_sharing
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+# Saida solta do build web e material pessoal de apresentacao
+/[Dd]ata/
+Roteiro_Apresentacao_EscapeRoom3D.pdf
+ProjectSettings/Packages/com.unity.connect.share/
